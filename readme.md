@@ -1,4 +1,4 @@
-### 🌟 Welcome to CardioShield AI!
+### Welcome to CardioShield AI!
 
 This project is an end-to-end Machine Learning prototype that predicts the risk of heart disease based on patient clinical indicators. It is divided into two distinct components:
 1. **The Brain (`train_model.py`):** An offline machine learning script that trains a model on historical patient records and saves its knowledge.
